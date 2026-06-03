@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="../CSS/weather.css">
+</head>
+
+<body>
+    <div class="weather-card">
+
+        <h1>Weather Dashboard</h1>
+
+        <div class="search-box">
+
+            <input type="text" id="cityInput" placeholder="Enter city name">
+
+            <button type="button" onclick="getWeather()">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </button>
+
+        </div>
+
+        <div class="loader" id="loader"></div>
+
+        <h2 id="cityName">Search Any City</h2>
+
+        <img id="weatherIcon" class="weather-icon" src="https://openweathermap.org/img/wn/01d@4x.png"
+            alt="Weather Icon">
+
+        <div class="temp" id="temperature">--°C</div>
+
+        <p class="description" id="description">
+            Weather Description
+        </p>
+
+        <div class="details">
+
+            <div class="detail-box">
+                <i class="fas fa-droplet"></i>
+                <span id="humidity">--%</span>
+                <p>Humidity</p>
+            </div>
+
+            <div class="detail-box">
+                <i class="fas fa-wind"></i>
+                <span id="wind">-- km/h</span>
+                <p>Wind Speed</p>
+            </div>
+
+            <div class="detail-box">
+                <i class="fas fa-temperature-high"></i>
+                <span id="feelsLike">--°C</span>
+                <p>Feels Like</p>
+            </div>
+
+            <div class="detail-box">
+                <i class="fas fa-gauge-high"></i>
+                <span id="pressure">--</span>
+                <p>Pressure</p>
+            </div>
+
+        </div>
+
+    </div>
+    <script src="../javaScript/weather.js"></script>
+</body>
+
+</html>
